@@ -44,7 +44,7 @@ Este fenómeno constituye una hipótesis central para analizar las confusiones e
 
 ### 6. Boton Collab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USUARIO/REPOSITORIO/blob/RAMA/ruta/tu_notebook.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/alejandroFili/Proyecto4-CriticoArte/blob/af231487cb88ab6102e3c5037c52f7282621be6f/Proyecto_4_Entrega.ipynb)
 
 ### A:Extraccion de caracteristicas
 
@@ -147,6 +147,10 @@ P4 — Prompt Ensemble de los anteriores
 | FAISS HNSW (M=32, efSearch=64)  | 2188.34         | 1762.46                         | 353.84                       | 1.30x              | 0.9993              | 0.7629           | 0.662       | 0.8422            | 0.8466              |
 
 # Reto : Vecinos mas cercanos
+
+![Visualizacion](attachments/7.png)
+
+![Visualizacion](attachments/8.png)
 
 | Artista                   | Movimiento                        | Latencia_us | Vecino_1                  | Sim_Vecino_1 | Aciertos_Mismo_Autor_Top5 |
 | :------------------------ | :-------------------------------- | ----------: | :------------------------ | -----------: | ------------------------: |
