@@ -38,9 +38,11 @@ En `artists.csv`, el movimiento artístico está asignado **a nivel de pintor y 
 
 Este fenómeno constituye una hipótesis central para analizar las confusiones en la anotación _zero-shot_ y las distancias en el espacio vectorial.
 
-### 5. Enlace dataset OneDrive
+### 5. Enlaces
 
-[Link](https://upm365-my.sharepoint.com/:u:/g/personal/a_filimon_alumnos_upm_es/IQByRl-bLFfVR5uxTJch8r7jAcSHz7cadmMRjRxPq67QjFI?e=Zcs5jM)
+[Dataset OneDrive](https://upm365-my.sharepoint.com/:u:/g/personal/a_filimon_alumnos_upm_es/IQByRl-bLFfVR5uxTJch8r7jAcSHz7cadmMRjRxPq67QjFI?e=Zcs5jM)
+
+[Video OneDrive](https://upm365-my.sharepoint.com/:v:/g/personal/a_filimon_alumnos_upm_es/IQCqkhM73LnNR4LqkvuwZsc7AbmF6nLpQzjzBndWynwI1mY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RK1an7)
 
 ### 6. Boton Collab
 
