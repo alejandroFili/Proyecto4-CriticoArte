@@ -216,3 +216,21 @@ P4 — Prompt Ensemble de los anteriores
 #### Mapa t-SNE Coloreado por movimiento
 
 ![Visualizacion](attachments/6.png)
+
+# Pregunta Wooclap
+
+### ¿Que artista es el más "original" (alejado del resto) de nuestro dataset?
+
+Opciones:
+
+Pablo Picasso
+
+Vincent van Gogh
+
+Salvador Dali
+
+Michelangelo
+
+#### Setup (las imagenes estan disponibles en attachments):
+
+![Visualizacion](attachments/pregunta.png)
