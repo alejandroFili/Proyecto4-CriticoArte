@@ -44,7 +44,7 @@ Este fenómeno constituye una hipótesis central para analizar las confusiones e
 
 ### 6. Boton Collab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/alejandroFili/Proyecto4-CriticoArte/blob/main/Proyecto_4_Entrega.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alejandroFili/Proyecto4-CriticoArte/blob/main/Proyecto_4_Entrega.ipynb)
 
 ### A:Extraccion de caracteristicas
 
